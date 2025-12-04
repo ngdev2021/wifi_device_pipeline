@@ -1,0 +1,10 @@
+# TechSpecs API Credentials
+# Get your API credentials from https://techspecs.io
+# Copy this file to .env and fill in your credentials
+
+TECHSPECS_API_KEY=c8ef5c5c-4799-4dc8-b84d-9d187d6012ad
+TECHSPECS_API_ID=6930f7cac2302605ddb0b6cb
+
+# Optional: Other API credentials can be added here
+# EXAMPLE_API_KEY=your_key_here
+
